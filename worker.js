@@ -1,6 +1,6 @@
 // worker.js — Cloudflare Worker: bộ đếm lượt xem (D1) + trả file của trang
 // Mỗi lượt mở trang = +1, tính đúng 1 lần dù mạng chập chờn (mỗi lượt có mã riêng).
-const START = 639264; // số mà người đầu tiên vào sẽ thấy
+const START = 29732988; // số mà người đầu tiên vào sẽ thấy
 const BOT = /[a-z]bot\/|\bbot\b|crawl|spider|slurp|facebookexternalhit|curl\/|wget|python-requests|headlesschrome/i;
 let ready;
 
